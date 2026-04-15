@@ -1,0 +1,15 @@
+expectation_id,expectation_title,status,passed,detail
+1,Unicite de trade_id,PASS,1,doublons sur trade_id = 0
+2,Colonnes obligatoires non nulles,PASS,1,"NaN par colonne = {'trade_id': 0, 'isin': 0, 'trade_date': 0, 'asset_class': 0, 'price': 0, 'quantity': 0, 'default_flag': 0, 'counterparty_id_hash': 0}"
+3,settlement_date >= trade_date,PASS,1,lignes invalides = 0
+4,bid < ask,PASS,1,lignes invalides = 0
+5,price dans la fourchette bid/ask,PASS,1,lignes invalides = 0
+6,mid_price coherent,PASS,1,lignes invalides = 0
+7,asset_class dans le referentiel normalise,PASS,1,valeurs invalides = aucune | nb lignes invalides = 0
+8,Pas de contradiction rating investissement + defaut,PASS,1,lignes invalides = 0
+9,notional_eur > 0,PASS,1,lignes invalides = 0
+10,"country_risk dans [0, 100]",PASS,1,lignes invalides = 0
+11,Format ISIN valide,PASS,1,lignes invalides = 0
+12,"volatility_30d dans [0.1, 200]",PASS,1,lignes invalides = 0
+13,Completude globale > 90%,PASS,1,completude = 100.0% | cellules manquantes = 0
+14,Absence de PII en clair,PASS,1,"colonnes PII en clair presentes = aucune | colonnes hashees presentes = ['counterparty_name_hash', 'trader_id_hash']"
