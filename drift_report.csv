@@ -1,0 +1,6 @@
+variable,ks_stat,p_value,drift_detecte
+price,0.016397,0.603632,N
+volatility_30d,0.015591,0.666426,N
+notional_eur,0.027111,0.083561,N
+volume_j,0.013356,0.832111,N
+country_risk,0.016321,0.609547,N
