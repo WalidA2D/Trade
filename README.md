@@ -1,7 +1,7 @@
 # TradeCleanse — Projet de fin de module
 ## DCLE821 — Atelier Data Cleansing | EPSI Mastère Expert IA 2025-2026
 ### Client fictif : QuantAxis Capital (Hedge Fund — 2,3 Mds EUR d'actifs)
-
+#### KREIR Yanis / AIT DAOUD Walid
 ---
 
 ## Contexte
