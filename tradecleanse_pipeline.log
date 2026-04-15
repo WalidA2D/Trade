@@ -1,0 +1,27 @@
+2026-04-15 10:47:42,198 | INFO | Dataset charge : 8950 lignes, 20 colonnes
+2026-04-15 10:47:42,199 | INFO | [Sentinelles] 8950 -> 8950 lignes
+2026-04-15 10:47:42,199 | INFO | [Doublons] 8950 -> 8950 lignes
+2026-04-15 10:47:42,199 | INFO | [Types] 8950 -> 8950 lignes
+2026-04-15 10:47:42,200 | INFO | [asset_class] 8950 -> 8950 lignes
+2026-04-15 10:47:42,200 | INFO | [Incoherences financieres] 8950 -> 8950 lignes
+2026-04-15 10:47:42,200 | INFO | [Regles metier] 8950 -> 8950 lignes
+2026-04-15 10:47:42,200 | INFO | [Outliers] 8950 -> 8950 lignes
+2026-04-15 10:47:42,200 | INFO | [Valeurs manquantes] 8950 -> 8950 lignes
+2026-04-15 10:47:42,202 | INFO | [Pseudonymisation RGPD] 8950 -> 8950 lignes
+2026-04-15 10:47:42,338 | INFO | Dataset nettoye sauvegarde : tradecleanse_clean.csv
+2026-04-15 12:45:44,551 | INFO | Dataset charge : 8950 lignes, 20 colonnes
+2026-04-15 12:45:45,050 | INFO | [Sentinelles] 8950 -> 8950 lignes | supprimees=0 | NaN total avant=2501, apres=2599, ajoutes=98
+2026-04-15 12:45:45,268 | INFO | [Doublons] 8950 -> 8750 lignes | supprimees=200 | doublons exacts=200, doublons trade_id=200, keep='last'
+2026-04-15 12:45:45,512 | INFO | [Types] 8750 -> 8750 lignes | supprimees=0 | trade_date: +0 NaT | settlement_date: +0 NaT | bid: +0 NaN | ask: +0 NaN | mid_price: +0 NaN | price: +0 NaN | notional_eur: +0 NaN | quantity: +0 NaN | volume_j: +0 NaN | volatility_30d: +0 NaN | country_risk: +0 NaN | default_flag: +0 NaN
+2026-04-15 12:45:45,542 | INFO | [asset_class] 8750 -> 8750 lignes | supprimees=0 | NaN ajoutes=187, valeurs finales=['bond', 'derivative', 'equity', 'fx']
+2026-04-15 12:45:45,698 | INFO | [Incoherences financieres] 8750 -> 8750 lignes | supprimees=0 | 5a settlement<trade corrigees=80 | 5b bid>ask inversees=120 | 5c mid_price recalcules=297 | 5d price hors fourchette remplacees=150 | 5e notionnels negatifs corriges abs()=40 | 5f contradictions rating/default neutralisees=96
+2026-04-15 12:45:45,736 | INFO | [Regles metier] 8750 -> 8750 lignes | supprimees=0 | country_risk invalides->NaN=0 | volatility_30d invalides->NaN=0 | default_flag invalides->NaN=0 | quantity<=0 -> NaN=0
+2026-04-15 12:45:51,249 | INFO | [Outliers] 8750 -> 8750 lignes | supprimees=0 | notional_eur: outliers=1018, lower=-5202583.6987, upper=8806576.4712, strategie=winsorisation | volatility_30d: outliers=0, lower=-36.025, upper=125.455, strategie=winsorisation | volume_j: outliers=0, lower=-2586194.375, upper=7590190.625, strategie=winsorisation | isolation_forest anomalies multivariees=263
+2026-04-15 12:45:51,357 | INFO | [Valeurs manquantes] 8750 -> 8750 lignes | supprimees=0 | asset_class: taux_avant=2.14%, imputation=mode(fx) + flag | volatility_30d: taux_avant=13.7%, imputation=mediane(45.51) + flag | credit_rating: taux_avant=16.08%, imputation='unknown' + flag | country_risk: taux_avant=0.34%, imputation=mediane(38.1) + flag
+2026-04-15 12:45:51,875 | INFO | [Pseudonymisation RGPD] 8750 -> 8750 lignes | supprimees=0 | colonnes pseudonymisees=['trader_id', 'counterparty_name', 'counterparty_id']
+2026-04-15 12:45:52,183 | INFO | Completude globale avant=98.6%
+2026-04-15 12:45:52,186 | INFO | Completude globale apres=100.0%
+2026-04-15 12:45:52,190 | INFO | Doublons exacts avant=200, apres=0
+2026-04-15 12:45:52,195 | INFO | Doublons trade_id apres=0
+2026-04-15 12:45:52,199 | INFO | DQS final=100.0
+2026-04-15 12:45:53,415 | INFO | Dataset nettoye sauvegarde : data/tradecleanse_clean.csv
